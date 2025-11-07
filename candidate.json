@@ -1,0 +1,7 @@
+{
+  "name": "John Doe",
+  "role": "Full Stack Developer",
+  "skills": ["React", "Node.js", "MongoDB"],
+  "linkedin": "https://linkedin.com/in/johndoe",
+  "portfolio": "https://johndoe.dev"
+}
